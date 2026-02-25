@@ -52,20 +52,7 @@ The model was trained on a custom annotated dataset containing 7 classes:
 4: passenger  
 5: driver_without_helmet  
 6: passenger_without_helmet
-HelmetDetection Project/
-│
-├── HelmetDetection Dataset/
-│
-├── training_results/
-│     ├── weights/
-│     │     ├── best.pt
-│     │     └── last.pt
-│     ├── results.png
-│
-├── predictions/
-│
-├── train.ipynb
-└── README.md
+
 The model supports:
 
 Image prediction
